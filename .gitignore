@@ -25,3 +25,9 @@ dist-ssr/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local hackathon prep / one-off scripts
+PayoutGuard_AI_Technical_Analysis_and_Judge_QA.pdf
+generate_report_pdf.py
+multilingual.md
+
